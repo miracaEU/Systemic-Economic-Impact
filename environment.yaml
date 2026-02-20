@@ -1,4 +1,4 @@
-name: miraca_template
+name: miraca_template_1
 channels:
   - conda-forge
 dependencies:
@@ -12,6 +12,12 @@ dependencies:
   - black
   - ruff
   - ipykernel
+  - osmnx
+  - contextily
+  - seaborn
+  - pathlib
+  - pyarrow
+  - openpyxl
   - pip:
       - "-e ."
       - git+https://github.com/miracaEU/miraca-book.git
